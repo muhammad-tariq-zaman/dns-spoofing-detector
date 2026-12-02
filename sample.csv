@@ -1,0 +1,7 @@
+query_id,domain,resolved_ip,expected_ip,ttl_seconds,response_ms
+Q1,login.example.com,93.184.216.34,93.184.216.34,300,12
+Q2,mail.example.com,203.0.113.99,203.0.113.10,300,15
+Q3,portal.example.com,198.51.100.7,198.51.100.7,30,9
+Q4,login.example.com,93.184.216.34,93.184.216.34,300,11
+Q5,login.example.com,192.0.2.55,93.184.216.34,300,14
+Q6,files.example.com,192.0.2.10,192.0.2.10,3600,8
